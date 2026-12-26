@@ -46,6 +46,7 @@ No 2) [Kotlin for Android: Beginner to Advanced.](http://bit.ly/2k2cFU2) 1,893 r
 
 
 #### Productivity
+- [Annapurna](https://github.com/ShashankS1011/Annapurna) - Offline-first, zero-tracker native Android family cookbook, 7-day meal planner, and hands-free kitchen assistant written in Java 11.
 * [K-9 Mail: Advanced Email for Android. ★3,488](https://github.com/k9mail/k-9?utm_source=mybridge&utm_medium=email&utm_campaign=read_more)
 
 * [The ownCloud Android App: Organize and Store everything. ★2,343](https://github.com/owncloud/android?utm_source=mybridge&utm_medium=email&utm_campaign=read_more)
